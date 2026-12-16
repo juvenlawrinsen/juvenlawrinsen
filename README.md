@@ -1,6 +1,6 @@
 ### Hi, I'm Juven Lawrinsen
 
-Informatics undergraduate at **Universitas Tanjungpura (UNTAN)**, Pontianak (`GPA 3.85 / 4.00`).  
+Informatics undergraduate at **Universitas Tanjungpura (UNTAN)**, Pontianak 
 I focus on **Data, Applied AI/NLP, and Systems/Backend Engineering**, with a background in competitive programming and computer networking.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Juven%20Lawrinsen-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juven-lawrinsen-280656315/)
