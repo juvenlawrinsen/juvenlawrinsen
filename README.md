@@ -48,8 +48,8 @@ Informatics student at **Universitas Tanjungpura** focused on turning algorithms
       Non-blocking multiplexed TCP servers (<code>selectors</code>), binary length-prefixed framing protocols, Linux environments, and network lab instruction.
     </td>
     <td width="50%" valign="top">
-      <h4>Automation & Embedded IoT</h4>
-      Computer-vision automation combining <code>OpenCV</code>, multi-threaded <code>Tesseract OCR</code>, and Android ADB, alongside layered ESP32 + MQTT smart access control designs.
+      <h4>Embedded & IoT Systems</h4>
+      Layered <code>ESP32</code> + <code>MQTT</code> smart access control design featuring 3.3V diode-clamped sensor interfacing, NVS offline failover, and real-time web telemetry.
     </td>
   </tr>
 </table>
@@ -59,7 +59,7 @@ Informatics student at **Universitas Tanjungpura** focused on turning algorithms
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,php,java,html,css,react,nextjs,tailwind,nodejs,pytorch,tensorflow,sklearn,opencv,sqlite,mysql,docker,linux,git,githubactions&perline=11" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,php,java,html,css,react,nextjs,tailwind,nodejs,pytorch,tensorflow,sklearn,sqlite,mysql,docker,linux,git,githubactions&perline=7" alt="Tech Stack" />
 </p>
 
 ---
@@ -73,7 +73,6 @@ Informatics student at **Universitas Tanjungpura** focused on turning algorithms
 | **[arus-finance](https://github.com/juvenlawrinsen/arus-finance)** | Full-Stack Web | `TypeScript` `Next.js 15` `SQLite` `Docker` | Personal finance ledger featuring integer minor-unit arithmetic, RFC-4180 CSV import deduplication, rule categorization, and what-if cashflow forecasting. |
 | **[xyz-digital-print](https://github.com/juvenlawrinsen/xyz-digital-print)** | Full-Stack Web | `PHP 8` `MySQL` `JavaScript` | Digital printing pre-order and production tracking platform with dynamic pricing calculator, gated file uploads, digital proofing, and invoices. |
 | **[python-async-tcp-chat](https://github.com/juvenlawrinsen/python-async-tcp-chat)** | Systems / Network | `Python` `selectors` `TCP` | Single-threaded non-blocking broadcast server with 4-byte big-endian length-prefixed framing and per-client I/O buffers. |
-| **[sudokubot](https://github.com/juvenlawrinsen/sudokubot)** | CV & Automation | `Python` `OpenCV` `Tesseract` `ADB` | End-to-end Android Sudoku solver using ADB screen capture, parallel OCR cell parsing, backtracking search, and automated touch input. |
 | **[smart-door-lock-iot](https://github.com/juvenlawrinsen/smart-door-lock-iot)** | Embedded / IoT | `ESP32` `MQTT` `Architecture` | 5-layer IoT system design, ESP32 pinout with 3.3V diode clamping, NVS offline failover, and role-based web dashboard specification. |
 
 ---
@@ -88,14 +87,6 @@ Informatics student at **Universitas Tanjungpura** focused on turning algorithms
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=juvenlawrinsen&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
   &nbsp;
   <img src="https://streak-stats.demolab.com?user=juvenlawrinsen&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juvenlawrinsen/juvenlawrinsen/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juvenlawrinsen/juvenlawrinsen/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/juvenlawrinsen/juvenlawrinsen/output/github-contribution-grid-snake.svg" />
-  </picture>
 </p>
 
 <p align="center">
