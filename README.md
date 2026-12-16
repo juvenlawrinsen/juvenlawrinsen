@@ -59,7 +59,7 @@ Informatics student at **Universitas Tanjungpura** focused on turning algorithms
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,cpp,php,java,nextjs,tailwind,pytorch,tensorflow,sklearn,opencv,sqlite,mysql,docker,linux,git&perline=8" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,php,java,html,css,react,nextjs,tailwind,nodejs,pytorch,tensorflow,sklearn,opencv,sqlite,mysql,docker,linux,git,githubactions&perline=11" alt="Tech Stack" />
 </p>
 
 ---
