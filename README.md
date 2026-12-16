@@ -1,58 +1,103 @@
-### Hi, I'm Juven Lawrinsen
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0284c7&height=175&section=header&text=Juven%20Lawrinsen&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Applied%20AI%20%E2%80%A2%20Full-Stack%20Engineering%20%E2%80%A2%20Systems&descAlignY=58&descSize=16" alt="Juven Lawrinsen Header" />
+</p>
 
-Informatics undergraduate at **Universitas Tanjungpura (UNTAN)**, Pontianak (`GPA 3.85 / 4.00`).  
-I focus on **Data, Applied AI/NLP, and Full-Stack / Systems Engineering**, with a background in competitive programming and computer networking.
+<p align="center">
+  <a href="https://github.com/juvenlawrinsen">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1100&color=38BDF8&center=true&vCenter=true&width=620&lines=Applied+AI%2C+NLP+%26+Machine+Learning+Pipelines;Full-Stack+TypeScript%2C+Next.js+%26+PHP+Systems;Networking%2C+Computer+Vision+%26+IoT+Engineering" alt="Typing SVG" />
+  </a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juven%20Lawrinsen-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juven-lawrinsen-280656315/)
-[![Email](https://img.shields.io/badge/Email-juvenlauwrinsen7%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:juvenlauwrinsen7@gmail.com)
-[![Codeforces](https://img.shields.io/badge/Codeforces-Rating%201147-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/)
-
----
-
-#### Highlights
-- **1st Place** (out of 90 teams / 270 participants across 5 universities) — *Untan Programming Contest (UPC) VI 2026*
-- **Participant** — *GEMASTIK 2026* (Competitive Programming Division)
-- **Former Lab Assistant**, Computer Networks — guided lab sessions and graded 133 students at UNTAN (2026)
-- **AI Data Evaluator (Freelance Remote)** — evaluated English LLM outputs against strict factual & rubric guidelines (2026)
-- **PIC of Competition Outreach** (IKOMTEK, HMIF UNTAN) & Board Member of Competitive Programming, Web Dev, and Data Mining Study Clubs
-
----
-
-#### Featured Repositories
-
-| Project | Stack | Summary |
-| --- | --- | --- |
-| **[indobert-hoax-adversarial](https://github.com/juvenlawrinsen/indobert-hoax-adversarial)** | `Python` `PyTorch` `Transformers` | Thesis research pipeline testing IndoBERT robustness against MLM word substitutions & Indonesian Algospeak attacks. |
-| **[arus-finance](https://github.com/juvenlawrinsen/arus-finance)** | `TypeScript` `Next.js` `SQLite` `Docker` | Full-stack personal finance ledger with CSV import deduplication, rule engine, budget pacing, and cashflow forecasting. |
-| **[python-async-tcp-chat](https://github.com/juvenlawrinsen/python-async-tcp-chat)** | `Python` `Sockets` `selectors` | Non-blocking multiplexed TCP broadcast server and client with 4-byte length-prefixed binary framing. |
-| **[xyz-digital-print](https://github.com/juvenlawrinsen/xyz-digital-print)** | `PHP` `MySQL` `JavaScript` | Pre-order sales management and production tracking web app with digital proofing, invoices, and role-based workflows. |
-| **[sudokubot](https://github.com/juvenlawrinsen/sudokubot)** | `Python` `OpenCV` `Tesseract` `ADB` | Automated Android Sudoku solver combining multi-threaded OCR grid extraction, backtracking search, and ADB input. |
-| **[smart-door-lock-iot](https://github.com/juvenlawrinsen/smart-door-lock-iot)** | `ESP32` `MQTT` `IoT` | 5-layer IoT architecture, hardware pinout, and NVS offline-failover design for a fingerprint smart door lock system. |
-| **[sma-santo-paulus-website](https://github.com/juvenlawrinsen/sma-santo-paulus-website)** | `HTML` `CSS` `Responsive` | Multi-page responsive school profile website for SMA Santo Paulus Pontianak (Web Programming coursework). |
+<p align="center">
+  <a href="https://www.linkedin.com/in/juven-lawrinsen-280656315/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:juvenlauwrinsen7@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-1E293B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-#### Tools & Technologies
+### About
 
-**Languages**  
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+Informatics student at **Universitas Tanjungpura** focused on turning algorithms and models into reliable software. My work spans **Indonesian NLP & machine learning pipelines**, **full-stack web engineering**, **low-level networking**, and **embedded IoT systems**.
 
-**Data, AI & Systems**  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Ubuntu%20Linux-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+- **1st Place** — *Untan Programming Contest (UPC) VI 2026* (out of 90 teams across 5 universities)
+- **Competitive Programmer** — *GEMASTIK 2026* (National Student ICT Competition)
+- Active across **Competitive Programming**, **Web Development**, and **Data Mining** engineering communities at UNTAN
 
 ---
 
-#### Currently Working On
-- Running adversarial robustness benchmarks on `indobenchmark/indobert-base-p1` for my undergraduate thesis.
-- Deepening practical SQL, Pandas EDA, and backend API engineering for upcoming Data / AI / Software Engineering internships.
+### Engineering Domains
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Applied AI & Machine Learning</h4>
+      Indonesian NLP adversarial robustness (<code>IndoBERT</code>, <code>PyTorch</code>), 5-fold CNN ensembles (<code>Keras</code>), gradient-boosted tabular models (<code>XGBoost</code>), and tested text classification pipelines.
+    </td>
+    <td width="50%" valign="top">
+      <h4>Full-Stack Web Systems</h4>
+      End-to-end web apps with strict data integrity: TypeScript/Next.js 15 financial ledgers (<code>node:sqlite</code>, Docker, CI) and PHP 8/MySQL pre-order production tracking platforms.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Systems & Networking</h4>
+      Non-blocking multiplexed TCP servers (<code>selectors</code>), binary length-prefixed framing protocols, Linux environments, and network lab instruction.
+    </td>
+    <td width="50%" valign="top">
+      <h4>Automation & Embedded IoT</h4>
+      Computer-vision automation combining <code>OpenCV</code>, multi-threaded <code>Tesseract OCR</code>, and Android ADB, alongside layered ESP32 + MQTT smart access control designs.
+    </td>
+  </tr>
+</table>
+
+---
+
+### Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,cpp,php,java,nextjs,tailwind,pytorch,tensorflow,sklearn,opencv,sqlite,mysql,docker,linux,git&perline=8" alt="Tech Stack" />
+</p>
+
+---
+
+### Selected Projects
+
+| Project | Domain | Stack | What It Does |
+| --- | --- | --- | --- |
+| **[indobert-hoax-adversarial](https://github.com/juvenlawrinsen/indobert-hoax-adversarial)** | Applied NLP | `Python` `PyTorch` `Transformers` | Evaluates IndoBERT resilience against black-box MLM word substitutions and Indonesian Algospeak attacks, with offline adversarial augmentation. |
+| **[applied-ml-lab](https://github.com/juvenlawrinsen/applied-ml-lab)** | Machine Learning | `TensorFlow` `XGBoost` `Scikit-Learn` | Modular ML lab spanning 5-fold Keras CNN digit recognition, K-fold XGBoost heart disease prediction (88.8% CV), and pytest-backed NLP spam detection. |
+| **[arus-finance](https://github.com/juvenlawrinsen/arus-finance)** | Full-Stack Web | `TypeScript` `Next.js 15` `SQLite` `Docker` | Personal finance ledger featuring integer minor-unit arithmetic, RFC-4180 CSV import deduplication, rule categorization, and what-if cashflow forecasting. |
+| **[xyz-digital-print](https://github.com/juvenlawrinsen/xyz-digital-print)** | Full-Stack Web | `PHP 8` `MySQL` `JavaScript` | Digital printing pre-order and production tracking platform with dynamic pricing calculator, gated file uploads, digital proofing, and invoices. |
+| **[python-async-tcp-chat](https://github.com/juvenlawrinsen/python-async-tcp-chat)** | Systems / Network | `Python` `selectors` `TCP` | Single-threaded non-blocking broadcast server with 4-byte big-endian length-prefixed framing and per-client I/O buffers. |
+| **[sudokubot](https://github.com/juvenlawrinsen/sudokubot)** | CV & Automation | `Python` `OpenCV` `Tesseract` `ADB` | End-to-end Android Sudoku solver using ADB screen capture, parallel OCR cell parsing, backtracking search, and automated touch input. |
+| **[smart-door-lock-iot](https://github.com/juvenlawrinsen/smart-door-lock-iot)** | Embedded / IoT | `ESP32` `MQTT` `Architecture` | 5-layer IoT system design, ESP32 pinout with 3.3V diode clamping, NVS offline failover, and role-based web dashboard specification. |
+
+---
+
+### GitHub Activity & Metrics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=juvenlawrinsen&theme=tokyonight" alt="GitHub Profile Summary" width="96%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=juvenlawrinsen&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  &nbsp;
+  <img src="https://streak-stats.demolab.com?user=juvenlawrinsen&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juvenlawrinsen/juvenlawrinsen/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juvenlawrinsen/juvenlawrinsen/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/juvenlawrinsen/juvenlawrinsen/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e3a5f,100:0f172a&height=95&section=footer" alt="Footer Wave" />
+</p>
