@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="https://github.com/juvenlawrinsen">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1100&color=38BDF8&center=true&vCenter=true&width=620&lines=Applied+AI%2C+NLP+%26+Machine+Learning+Pipelines;Full-Stack+TypeScript%2C+Next.js+%26+PHP+Systems;Networking%2C+Computer+Vision+%26+IoT+Engineering" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1100&color=38BDF8&center=true&vCenter=true&width=620&lines=Applied+AI%2C+NLP+%26+Machine+Learning+Pipelines;Full-Stack+TypeScript%2C+Next.js+%26+PHP+Systems;Networking%2C+Backend+%26+Embedded+Systems" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/juven-lawrinsen-280656315/">
+  <a href="https://www.linkedin.com/in/juven-lawrinsen/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:juvenlauwrinsen7@gmail.com">
@@ -73,7 +73,6 @@ Informatics student at **Universitas Tanjungpura** focused on turning algorithms
 | **[arus-finance](https://github.com/juvenlawrinsen/arus-finance)** | Full-Stack Web | `TypeScript` `Next.js 15` `SQLite` `Docker` | Personal finance ledger featuring integer minor-unit arithmetic, RFC-4180 CSV import deduplication, rule categorization, and what-if cashflow forecasting. |
 | **[xyz-digital-print](https://github.com/juvenlawrinsen/xyz-digital-print)** | Full-Stack Web | `PHP 8` `MySQL` `JavaScript` | Digital printing pre-order and production tracking platform with dynamic pricing calculator, gated file uploads, digital proofing, and invoices. |
 | **[python-async-tcp-chat](https://github.com/juvenlawrinsen/python-async-tcp-chat)** | Systems / Network | `Python` `selectors` `TCP` | Single-threaded non-blocking broadcast server with 4-byte big-endian length-prefixed framing and per-client I/O buffers. |
-| **[smart-door-lock-iot](https://github.com/juvenlawrinsen/smart-door-lock-iot)** | Embedded / IoT | `ESP32` `MQTT` `Architecture` | 5-layer IoT system design, ESP32 pinout with 3.3V diode clamping, NVS offline failover, and role-based web dashboard specification. |
 
 ---
 
